@@ -1,0 +1,633 @@
+/* =========================
+   PALETA DE COLORES
+========================= */
+
+:root {
+
+    --crema: #F5EEDD;
+    --papel: #F7F2E8;
+    --trigo: #E8D5B7;
+
+    --oliva: #8D9367;
+    --musgo: #A9AA7D;
+
+    --terracota: #D69A7A;
+    --rosa: #C97A72;
+
+    --tinta: #47352B;
+
+    --sombra: rgba(71,53,43,0.08);
+}
+
+/* =========================
+   RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:var(--papel);
+    color:var(--tinta);
+    font-family:'Nunito',sans-serif;
+    overflow-x:hidden;
+}
+
+/* =========================
+   TIPOGRAFÍA
+========================= */
+
+h1,h2,h3,h4{
+    font-family:'Cormorant Garamond',serif;
+    font-weight:600;
+}
+
+p{
+    line-height:1.8;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header{
+    position:fixed;
+    top:0;
+    width:100%;
+    z-index:999;
+
+    background:rgba(245,238,221,.95);
+
+    backdrop-filter:blur(10px);
+
+    border-bottom:1px solid var(--trigo);
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 8%;
+}
+
+.brand{
+    font-size:1.8rem;
+    color:var(--oliva);
+}
+
+nav ul{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+
+nav a{
+    color:var(--tinta);
+    text-decoration:none;
+    font-weight:600;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:var(--terracota);
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+
+    min-height:100vh;
+
+    background-image:url("../img/banner.jpg");
+
+    background-size:cover;
+    background-position:center center;
+    background-repeat:no-repeat;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    padding:120px 40px 40px;
+}
+
+.hero-content{
+
+    max-width:850px;
+
+    background:rgba(247,242,232,.62);
+
+    backdrop-filter:blur(8px);
+
+    padding:50px;
+
+    border-radius:30px;
+
+    box-shadow:
+    0 15px 35px rgba(0,0,0,.10);
+}
+
+.hero h1{
+
+    font-size:5rem;
+
+    line-height:1;
+
+    color:var(--tinta);
+
+    margin-bottom:20px;
+}
+
+.hero p{
+
+    font-size:1.25rem;
+
+    color:var(--tinta);
+
+    max-width:700px;
+
+    margin:auto;
+}
+
+.frase{
+
+    margin-top:20px;
+
+    color:var(--oliva);
+
+    font-style:italic;
+
+    font-size:1.5rem;
+
+    font-family:'Cormorant Garamond',serif;
+}
+
+/* =========================
+   BOTÓN
+========================= */
+
+.btn{
+
+    display:inline-block;
+
+    margin-top:30px;
+
+    padding:15px 30px;
+
+    background:var(--terracota);
+
+    color:white;
+
+    text-decoration:none;
+
+    border-radius:50px;
+
+    font-weight:700;
+
+    transition:.3s;
+
+    box-shadow:
+    0 5px 20px rgba(0,0,0,.08);
+}
+
+.btn:hover{
+
+    background:var(--rosa);
+
+    transform:translateY(-3px);
+}
+
+/* =========================
+   SECCIONES
+========================= */
+
+section{
+    padding:100px 10%;
+}
+
+section h2{
+
+    text-align:center;
+
+    color:var(--oliva);
+
+    font-size:3.5rem;
+
+    margin-bottom:40px;
+}
+
+section p{
+
+    max-width:900px;
+
+    margin:auto;
+}
+
+/* =========================
+   ESTADÍSTICAS
+========================= */
+
+.estadisticas{
+
+    background:var(--crema);
+
+    text-align:center;
+}
+
+.stat{
+    max-width:400px;
+    margin:auto;
+}
+
+#contador{
+
+    font-size:5rem;
+
+    color:var(--terracota);
+
+    font-family:'Cormorant Garamond',serif;
+}
+
+.stat p{
+
+    font-size:1.2rem;
+}
+
+/* =========================
+   QUIÉNES SOMOS
+========================= */
+
+#quienes{
+    background:white;
+}
+
+/* =========================
+   MANIFIESTO
+========================= */
+
+#manifiesto{
+
+    background:var(--papel);
+}
+
+#manifiesto iframe{
+
+    width:100%;
+
+    border:none;
+
+    border-radius:24px;
+
+    overflow:hidden;
+
+    box-shadow:
+    0 10px 30px var(--sombra);
+}
+
+/* =========================
+   BUSCADOR
+========================= */
+
+#busqueda{
+
+    width:100%;
+
+    max-width:600px;
+
+    margin:0 auto 30px auto;
+
+    display:block;
+
+    padding:16px 25px;
+
+    border:none;
+
+    border-radius:50px;
+
+    font-size:1rem;
+
+    box-shadow:
+    0 5px 20px var(--sombra);
+}
+
+#busqueda:focus{
+
+    outline:none;
+}
+
+/* =========================
+   MAPA
+========================= */
+
+#mapa{
+
+    height:550px;
+
+    border-radius:25px;
+
+    border:3px solid var(--trigo);
+
+    overflow:hidden;
+
+    margin-bottom:50px;
+
+    box-shadow:
+    0 10px 25px var(--sombra);
+}
+
+/* =========================
+   GRID BICOPIS
+========================= */
+
+#grid-bicopis{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(280px,1fr));
+
+    gap:30px;
+}
+
+/* =========================
+   TARJETAS
+========================= */
+
+.card{
+
+    background:#FFFDF8;
+
+    border:2px solid var(--trigo);
+
+    border-radius:24px;
+
+    padding:30px;
+
+    text-align:center;
+
+    transition:.3s;
+
+    box-shadow:
+    0 8px 25px var(--sombra);
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+}
+
+.card img{
+
+    width:110px;
+
+    height:110px;
+
+    object-fit:contain;
+
+    margin-bottom:15px;
+}
+
+.card h3{
+
+    color:var(--oliva);
+
+    margin-bottom:15px;
+
+    font-size:1.8rem;
+}
+
+.card p{
+
+    margin-bottom:8px;
+}
+
+/* =========================
+   TESTIMONIOS
+========================= */
+
+.testimonios{
+
+    background:white;
+}
+
+blockquote{
+
+    max-width:900px;
+
+    margin:30px auto;
+
+    text-align:center;
+
+    font-size:1.6rem;
+
+    font-style:italic;
+
+    color:var(--tinta);
+
+    font-family:'Cormorant Garamond',serif;
+}
+
+blockquote::before{
+
+    content:"“";
+
+    color:var(--terracota);
+
+    font-size:4rem;
+}
+
+/* =========================
+   GALERÍA DE LOGOS
+========================= */
+
+.logos{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(150px,1fr));
+
+    gap:40px;
+}
+
+.logos img{
+
+    width:120px;
+
+    margin:auto;
+
+    transition:.3s;
+}
+
+.logos img:hover{
+
+    transform:scale(1.08);
+}
+
+/* =========================
+   AGENDA
+========================= */
+
+#agenda iframe{
+
+    width:100%;
+
+    border:none;
+
+    border-radius:20px;
+
+    box-shadow:
+    0 10px 25px var(--sombra);
+}
+
+/* =========================
+   SEPARADOR
+========================= */
+
+.separador{
+
+    text-align:center;
+
+    font-size:2rem;
+
+    margin:30px 0;
+
+    opacity:.7;
+}
+
+/* =========================
+   UNETE
+========================= */
+
+#unete{
+
+    background:
+    linear-gradient(
+        rgba(71,53,43,.60),
+        rgba(71,53,43,.60)
+    ),
+    url("../img/convocatoria.jpeg");
+
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+}
+
+#unete .overlay{
+
+    text-align:center;
+
+    color:white;
+
+    padding:120px 40px;
+}
+
+#unete h2{
+
+    color:white;
+
+    font-size:4rem;
+
+    margin-bottom:20px;
+}
+
+#unete p{
+
+    max-width:700px;
+
+    margin:auto;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+
+    background:var(--tinta);
+
+    color:var(--crema);
+
+    text-align:center;
+
+    padding:60px 30px;
+}
+
+footer p{
+
+    max-width:800px;
+
+    margin:auto;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width:992px){
+
+    .hero h1{
+        font-size:4rem;
+    }
+
+    section h2{
+        font-size:3rem;
+    }
+}
+
+@media (max-width:768px){
+
+    nav{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:15px;
+    }
+
+    .hero-content{
+        padding:30px;
+    }
+
+    .hero h1{
+        font-size:3rem;
+    }
+
+    .hero p{
+        font-size:1.1rem;
+    }
+
+    .frase{
+        font-size:1.2rem;
+    }
+
+    section{
+        padding:80px 8%;
+    }
+
+    section h2{
+        font-size:2.4rem;
+    }
+
+    #unete h2{
+        font-size:3rem;
+    }
+
+    #contador{
+        font-size:4rem;
+    }
+}

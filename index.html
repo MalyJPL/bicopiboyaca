@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>BICOPIS Boyacá</title>
+
+    <!-- Tipografías -->
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>BICOPIS Boyacá</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="css/styles.css">
+        <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css">
+
+</head>
+
+<body>
+
+    <!-- HEADER (Menú visible) -->
+    <header>
+
+        <nav>
+
+            <div class="brand">
+                BICOPIS Boyacá
+            </div>
+
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#quienes">Quiénes somos</a></li>
+                <li><a href="#manifiesto">Manifiesto</a></li>
+                <li><a href="#mapa-section">Mapa</a></li>
+                <li><a href="#unete">Únete</a></li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- CONTENIDO -->
+    <section id="inicio" class="hero">
+
+        <div class="hero-content">
+
+            <h1>BICOPIS Boyacá</h1>
+
+            <p>
+                Red de Bibliotecas Comunitarias,
+                Populares e Itinerantes de Boyacá
+            </p>
+
+            <p class="frase">
+                Donde los libros, los caminos y las comunidades
+                se encuentran.
+            </p>
+
+            <a class="btn" href="#quienes">
+                Conocer la Red
+            </a>
+
+        </div>
+
+    </section>
+
+    <section id="quienes">
+        <h2>¿Quiénes somos?</h2>
+        <p>Las BICOPIS son espacios comunitarios que promueven lectura, cultura, memoria, participación y construcción de tejido social desde los territorios.</p>
+    </section>
+
+    <section id="manifiesto">
+        <h2>Manifiesto BICOPIS</h2>
+        <blockquote>Creemos en los libros que viajan, en las palabras que reúnen y en las comunidades que transforman sus territorios.</blockquote>
+        <iframe
+            src="https://heyzine.com/flip-book/bd39693d51.html"
+            title="Manifiesto BICOPIS"
+            width="100%"
+            height="750"
+            loading="lazy"
+            allowfullscreen>
+        </iframe>
+    </section>
+
+    <section id="mapa-section">
+        <h2>¿Dónde estamos?</h2>
+        <input type="search" id="busqueda" placeholder="Buscar por municipio o nombre" aria-label="Buscar bibliotecas">
+        <div id="mapa"></div>
+        <div id="grid-bicopis"></div>
+    </section>
+
+    <section id="unete">
+        <div class="overlay">
+            <h2>¿Quieres hacer parte?</h2>
+            <p>Súmate a la red departamental de Bibliotecas Comunitarias, Populares e Itinerantes de Boyacá.</p>
+            <a class="btn" href="https://forms.gle/4uQ8qeFWYuRT93K58" target="_blank">Registra tu BICOPI</a>
+        </div>
+    </section>
+
+    <footer><p>BICOPIS Boyacá · Lectura, cultura y comunidad</p></footer>
+
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>
