@@ -105,13 +105,14 @@ nav a:hover{
 
 .hero{
 
-    min-height:100vh;
+    min-height:max(100vh, 56vw);
 
     background-image:url("../img/banner.jpg");
 
-    background-size:cover;
-    background-position:center center;
+    background-size:contain;
+    background-position:center top;
     background-repeat:no-repeat;
+    background-color:var(--trigo);
 
     display:flex;
     justify-content:center;
