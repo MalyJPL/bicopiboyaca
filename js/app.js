@@ -1,14 +1,14 @@
 // js/app.js
 
 const contenedor =
-document.getElementById("grid-bicopis");
+document.getElementById("grid-bicopoi");
 
 const contador = document.getElementById(
 "contador"
 );
 
 if (contador) {
-contador.textContent = bicopis.length;
+contador.textContent = bicopoi.length;
 }
 
 function renderizar(lista){
@@ -36,6 +36,11 @@ ${b.cobertura}
 ${b.trayectoria}
 </p>
 
+<p>
+<a href="${b.IG}" target="_blank" rel="noopener noreferrer">Instagram</a>
+</p>
+
+
 </div>
 `;
 
@@ -44,7 +49,7 @@ ${b.trayectoria}
 }
 
 if (contenedor) {
-renderizar(bicopis);
+renderizar(bicopoi);
 }
 
 const busqueda = document
@@ -58,7 +63,7 @@ const texto =
 e.target.value.toLowerCase();
 
 const filtradas =
-bicopis.filter(b =>
+bicopoi.filter(b =>
 
 b.nombre.toLowerCase().includes(texto)
 ||
@@ -86,7 +91,7 @@ L.tileLayer(
 'https://tile.openstreetmap.org/{z}/{x}/{y}.png'
 ).addTo(mapa);
 
-bicopis.forEach(b=>{
+bicopoi.forEach(b=>{
 
 L.marker([b.lat,b.lng])
 .addTo(mapa)
